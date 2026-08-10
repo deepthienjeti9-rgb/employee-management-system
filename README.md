@@ -47,6 +47,7 @@ employee-management-system/
     │   └── style.css
     └── js/
 
+
 ## Future Improvements
 
 - Employee search functionality
