@@ -26,3 +26,31 @@ A web-based Employee Management System built using Flask, HTML, CSS, SQLite, Doc
 
 ```bash
 docker compose up --build
+The application will be available at:
+
+http://localhost:5000
+
+## Project Structure
+
+employee-management-system/
+├── app.py
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+├── employees.db
+├── README.md
+├── templates/
+│   ├── index.html
+│   └── edit.html
+└── static/
+    ├── css/
+    │   └── style.css
+    └── js/
+
+## Future Improvements
+
+- Employee search functionality
+- Employee authentication
+- Salary management
+- Employee dashboard
+- Deployment to cloud
