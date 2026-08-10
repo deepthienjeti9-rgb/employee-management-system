@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background-color: #f4f6f8;
+}
+
+h1 {
+    color: #333;
+}
+
+h2 {
+    color: #444;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+.employee {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.employee h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.employee p {
+    margin: 8px 0;
+}
+
+.employee a {
+    color: red;
+    text-decoration: none;
+}
